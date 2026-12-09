@@ -24,6 +24,13 @@
   </head>
 
   <body>
-    <%= yield %>
+    <header>
+        <h3>TO-DO List</h3>
+        <a href="http://127.0.0.1:3000/pages/home">pages/home</a>
+        <%= link_to "tasks/index", "/tasks/index" %>
+    </header>
+    <main>
+      <%= yield %>
+    </main>
   </body>
 </html>
