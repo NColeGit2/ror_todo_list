@@ -25,11 +25,17 @@
 
   <body>
     <header>
-        <h3>TO-DO List</h3>
-        <a href="http://127.0.0.1:3000/pages/home">pages/home</a>
-        <%= link_to "tasks/index", "/tasks/index" %>
+      <nav class="navbar bg-white navbar-expand-sm">
+        <div class="container-fluid">
+          <ul class="navbar-nav">
+            <li class="nav-item"><h3 class="navbar-brand d-inline">TO-DO List</h3></li>
+            <li class="nav-item"><%= link_to "Home", "/pages/home", class: "text-muted nav-link d-inline" %></li>
+            <li class="nav-item"><%= link_to "Index", "/tasks/index", class: "text-muted nav-link d-inline" %></li>
+          </ul>
+        </div>
+      </nav>
     </header>
-    <main>
+    <main class="m-2">
       <%= yield %>
     </main>
   </body>
