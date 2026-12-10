@@ -25,7 +25,26 @@
     <main>
         <h1>Tasks#index</h1>
         <p>This file is located in: /app/views/tasks/index.html.erb</p>
-
-        <
+        <div class="border rounded-3 overflow-auto">
+        <table class="table table-striped mb-0">
+            <thead>
+            </thead>
+            <tbody>
+            <% @tasks.each do |task| %>
+                <tr>
+                    <th scope="row"><%= task.id %></th>
+                    <td><%= task.title %></td>
+                    <td>
+                        <% if task.completed %>
+                            <div>Completed</div>
+                        <% else %>
+                            <div>Incomplete</div>
+                        <%end%>
+                    </td>
+                </tr>
+            <% end %>
+            </tbody>
+        </table>
+        </div>
     </main>
 </body>
