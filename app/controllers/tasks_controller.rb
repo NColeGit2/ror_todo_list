@@ -8,5 +8,13 @@ class TasksController < ApplicationController
     #i did this weird but i dont careit works
   end
 
+  def new
+    @task = Task.new
+  end
 
+  def create
+    Task.create(title: params[:task][:title], description: params[:task][:description])
+
+    redirect_to tasks_path
+  end
 end
