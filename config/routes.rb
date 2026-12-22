@@ -3,7 +3,7 @@ Rails.application.routes.draw do
   get "pages/home"
   #root "pages#home"
 
-  get "tasks/search"
+  get "/search", to: "tasks#search"
   resources :tasks
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.

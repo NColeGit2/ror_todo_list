@@ -8,6 +8,11 @@ class TasksController < ApplicationController
     #i did this weird but i dont careit works
   end
 
+  def search
+    @tasks=Task.where("title LIKE ? OR description LIKE ?", "%#{params[:query]}%", "%#{params[:query]}%")
+    render "index"
+  end
+
   def new
     @task = Task.new
   end
